@@ -1,0 +1,10 @@
+date_pt,change,scope
+2026-08-29,Site launched on byverbatim.com (Cloudflare Pages); robots.txt explicitly allows GPTBot / OAI-SearchBot / PerplexityBot / Claude-SearchBot and others; sitemap first submitted to Google Search Console,site-wide
+2026-09-04,5 static topic pages launched with FAQPage / Quotation / BreadcrumbList JSON-LD,5 topic pages
+2026-09-09,C-27 page renamed ("中国 AI 产品出海" -> "中国 AI 创始人出海"); new URL; old URL 301-redirected; scope statement added at top,C-27
+2026-09-09,Sitemap updated and resubmitted after the C-27 rename,site-wide
+2026-09-18,llms.txt published,site-wide
+2026-10-08,robots.txt adds Disallow: /*?q= (SearchAction template URLs reported as duplicates by Google),site-wide
+2026-10-08,A-27 page expanded from ~800 to ~2000 Chinese characters; FAQ from 3 to 5 items,A-27
+2026-11-08,C-06 page adds an editor's comparison table and decision table before the quotes,C-06
+2026-12-26,After all measurements: og:description attribution fix on C-06 page,C-06

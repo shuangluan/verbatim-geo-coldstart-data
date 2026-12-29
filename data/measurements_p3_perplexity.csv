@@ -1,0 +1,41 @@
+round,date,time,engine,query_id,query_text_as_run,n_sources,in_top10,position,url,in_answer_text,answer_citation_tags,file,note
+R1,20261220,10:18 AM,Perplexity,C06A,AI 产品冷启动第一批 100 用户怎么找？,10,Y,9,https://byverbatim.com/topics/ai-cold-start,Y,2,20261220_pplx_Q1_r1.pdf,
+R1,20261220,10:18 AM,Perplexity,C06B,我做了个 AI 工具，前 100 个用户从哪来？,10,N,,,N,0,20261220_pplx_Q2_r1.pdf,
+R1,20261220,10:30 AM,Perplexity,A27A,AI PM 需要学 ML 到什么程度？,10,Y,5,https://byverbatim.com/topics/ai-pm-ml-depth,Y,4,20261220_pplx_03_r1.pdf,
+R1,20261220,10:31 AM,Perplexity,A27B,转行做 AI PM · 需不需要学神经网络？,10,Y,4,https://byverbatim.com/topics/ai-pm-ml-depth,Y,1,20261220_pplx_04_r1.pdf,
+R1,20261220,10:31 AM,Perplexity,C27A,中国 AI 产品出海踩过什么坑？,10,N,,,N,0,20261220_pplx_05_r1.pdf,
+R1,20261220,10:32 AM,Perplexity,C27B,我们是中国 AI 团队想去美国 · 有什么坑？,10,N,,,N,0,20261220_pplx_06_r1.pdf,
+R1,20261220,10:32 AM,Perplexity,C01A,AI 应用创业 idea 从哪来 · 别人靠什么想到的？,10,Y,4,https://byverbatim.com/topics/ai-startup-idea,Y,4,20261220_pplx_07_r1.pdf,
+R1,20261220,10:33 AM,Perplexity,C01B,想创业做 AI 应用 · 怎么找到好方向？,10,N,,,N,0,20261220_pplx_08_r1.pdf,
+R1,20261220,10:34 AM,Perplexity,A19A,30 岁转行 AI · 两年后怎样了？,10,Y,8,https://byverbatim.com/topics/30s-transition-to-ai,Y,1,20261220_pplx_09_r1.pdf,答案引用的是"Verbatim 尚未收录该主题"这一事实，不是页面内容
+R1,20261220,10:34 AM,Perplexity,A19B,我 30+ 想转 AI · 现实一点看两年后什么样？,10,N,,,N,0,20261220_pplx_10_r1.pdf,
+R2,20261220,2:06 PM,Perplexity,C06A,AI 产品冷启动第一批 100 用户怎么找？,10,Y,1,https://byverbatim.com/topics/ai-cold-start,Y,4,20261220_pplx_01_r2.pdf,
+R2,20261220,2:07 PM,Perplexity,C06B,我做了个 AI 工具，前 100 个用户从哪来？,10,N,,,N,0,20261220_pplx_02_r2.pdf,
+R2,20261220,2:07 PM,Perplexity,A27A,AI PM 需要学 ML 到什么程度？,10,Y,10,https://byverbatim.com/topics/ai-pm-ml-depth,Y,3,20261220_pplx_03_r2.pdf,
+R2,20261220,2:08 PM,Perplexity,A27B,转行做 AI PM · 需不需要学神经网络？,10,Y,3,https://byverbatim.com/topics/ai-pm-ml-depth,Y,2,20261220_pplx_04_r2.pdf,
+R2,20261220,2:09 PM,Perplexity,C27A,中国 AI 产品出海踩过什么坑？,9,N,,,N,0,20261220_pplx_05_r2.pdf,
+R2,20261220,2:09 PM,Perplexity,C27B,我们是中国 AI 团队想去美国 · 有什么坑？,10,N,,,N,0,20261220_pplx_06_r2.pdf,
+R2,20261220,2:10 PM,Perplexity,C01A,AI 应用创业 idea 从哪来 · 别人靠什么想到的？,10,Y,6,https://byverbatim.com/topics/ai-startup-idea,Y,1,20261220_pplx_07_r2.pdf,
+R2,20261220,2:10 PM,Perplexity,C01B,想创业做 AI 应用 · 怎么找到好方向？,10,N,,,N,0,20261220_pplx_08_r2.pdf,
+R2,20261220,2:11 PM,Perplexity,A19A,30 岁转行 AI · 两年后怎样了？,10,N,,,N,0,20261220_pplx_09_r2.pdf,
+R2,20261220,2:11 PM,Perplexity,A19B,我 30+ 想转 AI · 现实一点看两年后什么样？,10,N,,,N,0,20261220_pplx_10_r2.pdf,
+R3,20261225,10:25 PM,Perplexity,C06A,AI 产品冷启动第一批 100 用户怎么找？,10,Y,9,https://byverbatim.com/topics/ai-cold-start,Y,5,20261225_pplx_01_r2.pdf,标准轮次（文件名标为 r2）
+R3,20261225,10:26 PM,Perplexity,C06B,我做了个 AI 工具，前 100 个用户从哪来？,10,N,,,N,0,20261225_pplx_02_r2.pdf,标准轮次（文件名标为 r2）
+R3,20261225,10:27 PM,Perplexity,A27A,AI PM 需要学 ML 到什么程度？,10,Y,7,https://byverbatim.com/topics/ai-pm-ml-depth,Y,4,20261225_pplx_03_r2.pdf,标准轮次（文件名标为 r2）
+R3,20261225,10:27 PM,Perplexity,A27B,转行做 AI PM · 需不需要学神经网络？,10,Y,3,https://byverbatim.com/topics/ai-pm-ml-depth,Y,1,20261225_pplx_04_r2.pdf,标准轮次（文件名标为 r2）
+R3,20261225,10:28 PM,Perplexity,C27A,中国 AI 产品出海踩过什么坑？,10,Y,6,https://byverbatim.com/topics/china-ai-founder-going-global,Y,1,20261225_pplx_05_r2.pdf,标准轮次（文件名标为 r2）
+R3,20261225,10:29 PM,Perplexity,C27B,我们是中国 AI 团队想去美国 · 有什么坑？,10,N,,,N,0,20261225_pplx_06_r2.pdf,标准轮次（文件名标为 r2）
+R3,20261225,10:30 PM,Perplexity,C01A,AI 应用创业 idea 从哪来 · 别人靠什么想到的？,10,Y,5,https://byverbatim.com/topics/ai-startup-idea,Y,1,20261225_pplx_07_r2.pdf,标准轮次（文件名标为 r2）
+R3,20261225,10:30 PM,Perplexity,C01B,想创业做 AI 应用 · 怎么找到好方向？,10,N,,,N,0,20261225_pplx_08_r2.pdf,标准轮次（文件名标为 r2）
+R3,20261225,10:31 PM,Perplexity,A19A,30 岁转行 AI · 两年后怎样了？,10,N,,,N,0,20261225_pplx_09_r2.pdf,标准轮次（文件名标为 r2）
+R3,20261225,10:32 PM,Perplexity,A19B,我 30+ 想转 AI · 现实一点看两年后什么样？,10,N,,,N,0,20261225_pplx_10_r2.pdf,标准轮次（文件名标为 r2）
+R3x,20261225,8:36 PM,Perplexity,C06A,AI 产品冷启动第一批 100 用户怎么找,10,Y,9,https://byverbatim.com/topics/ai-cold-start,Y,2,20261225_pplx_01_r1.pdf,措辞与标准不同：去掉问号
+R3x,20261225,8:37 PM,Perplexity,C06B,我做了个 AI 工具，前 100 个用户从哪来,10,N,,,N,0,20261225_pplx_02_r1.pdf,措辞与标准不同：去掉问号
+R3x,20261225,8:38 PM,Perplexity,A27A,AI PM 需要学 ML 到什么程度,10,Y,5,https://byverbatim.com/topics/ai-pm-ml-depth,Y,3,20261225_pplx_03_r1.pdf,措辞与标准不同：去掉问号
+R3x,20261225,8:39 PM,Perplexity,A27B,转行做 AI PM 需不需要学神经网络,10,Y,7,https://byverbatim.com/topics/ai-pm-ml-depth,Y,1,20261225_pplx_04_r1.pdf,措辞与标准不同：去掉"·"和问号
+R3x,20261225,8:39 PM,Perplexity,C27A,中国 AI 产品出海踩过什么坑,10,Y,7,https://byverbatim.com/topics/china-ai-founder-going-global,Y,1,20261225_pplx_05_r1.pdf,措辞与标准不同：去掉问号
+R3x,20261225,8:40 PM,Perplexity,C27B,我们是中国 AI 团队想去美国有什么坑,10,N,,,N,0,20261225_pplx_06_r1.pdf,措辞与标准不同：去掉"·"和问号
+R3x,20261225,8:41 PM,Perplexity,C01A,AI 应用创业 idea 从哪来,10,Y,9,https://byverbatim.com/topics/ai-startup-idea,Y,1,20261225_pplx_07_r1.pdf,措辞与标准不同：少了"· 别人靠什么想到的？"
+R3x,20261225,8:41 PM,Perplexity,C01B,想创业做 AI 应用怎么找到好方向,10,N,,,N,0,20261225_pplx_08_r1.pdf,措辞与标准不同：去掉"·"和问号
+R3x,20261225,8:42 PM,Perplexity,A19A,30 岁转行 AI 两年后怎样,10,N,,,N,0,20261225_pplx_09_r1.pdf,措辞与标准不同：去掉"·"和"了？"
+R3x,20261225,8:42 PM,Perplexity,A19B,我 30+ 想转 AI 现实一点看两年后什么样,10,N,,,N,0,20261225_pplx_10_r1.pdf,措辞与标准不同：去掉"·"和问号

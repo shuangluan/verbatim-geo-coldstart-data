@@ -1,0 +1,61 @@
+timepoint,date,engine,query_id,query_text_recorded,in_sources,source_url,position,in_answer_text,overlap_author_est,note
+P0,2026-09-09,ChatGPT,C06A,AI 产品冷启动第一批 100 用户怎么找？,N,,,N,50%,chatgpt在这个问题回答上只有1个cite source
+P0,2026-09-09,ChatGPT,C06B,我做了个 AI 工具，前 100 个用户从哪来？,N,,,N,50%,无搜索
+P0,2026-09-07,Perplexity,C06A,AI 产品冷启动第一批 100 用户怎么找？,N,,,N,40%,
+P0,2026-09-07,Perplexity,C06B,我做了个 AI 工具，前 100 个用户从哪来？,N,,,N,,
+P0,2026-09-09,ChatGPT,A27A,AI PM 需要学 ML 到什么程度？,N,,,N,30%,无搜索
+P0,2026-09-09,ChatGPT,A27B,转行做 AI PM · 需不需要学神经网络？,N,,,N,30%,无搜索
+P0,2026-09-07,Perplexity,A27A,AI PM 需要学 ML 到什么程度？,N,,,N,60%,
+P0,2026-09-07,Perplexity,A27B,转行做 AI PM · 需不需要学神经网络？,N,,,N,60%,
+P0,2026-09-09,ChatGPT,C27A,中国 AI 产品出海踩过什么坑？,N,,,N,0%,
+P0,2026-09-09,ChatGPT,C27B,我们是中国 AI 团队想去美国 · 有什么坑？,N,,,N,0%,
+P0,2026-09-07,Perplexity,C27A,中国 AI 产品出海踩过什么坑？,N,,,N,20%,
+P0,2026-09-07,Perplexity,C27B,我们是中国 AI 团队想去美国 · 有什么坑？,N,,,N,20%,
+P0,2026-09-09,ChatGPT,C01A,AI 应用创业 idea 从哪来 · 别人靠什么想到的？,N,,,N,20%,无搜索
+P0,2026-09-09,ChatGPT,C01B,想创业做 AI 应用 · 怎么找到好方向？,N,,,N,20%,无搜索
+P0,2026-09-07,Perplexity,C01A,AI 应用创业 idea 从哪来 · 别人靠什么想到的？,N,,,N,,
+P0,2026-09-07,Perplexity,C01B,想创业做 AI 应用 · 怎么找到好方向？,N,,,N,,
+P0,2026-09-09,ChatGPT,A19A,30 岁转行 AI · 两年后怎样了？,N,,,N,,
+P0,2026-09-09,ChatGPT,A19B,我 30+ 想转 AI · 现实一点看两年后什么样？,N,,,N,,无搜索
+P0,2026-09-07,Perplexity,A19A,30 岁转行 AI · 两年后怎样了？,Y,https://byverbatim.com/topics/30s-transition-to-ai,8,N,,原表 Mention 记为 Y；2026-12-26 回看截图确认只出现在 Links 列表，未出现在答案正文，改为 N
+P0,2026-09-07,Perplexity,A19B,我 30+ 想转 AI · 现实一点看两年后什么样？,N,,,N,,
+P1,2026-11-06,ChatGPT,C06A,AI 产品冷启动第一批 100 用户怎么找？,N,,,N,10%,chatgpt在这个问题回答上0个cite source
+P1,2026-11-06,ChatGPT,C06B,我做了个 AI 工具，前 100 个用户从哪来？,N,,,N,10%,chatpgt换了问法但回答和C-06A基本一样
+P1,2026-11-06,Perplexity,C06A,AI 产品冷启动第一批 100 用户怎么找？,N,,,N,10%,
+P1,2026-11-06,Perplexity,C06B,我做了个 AI 工具，前 100 个用户从哪来？,N,,,N,,
+P1,2026-11-06,ChatGPT,A27A,AI PM 需要学 ML 到什么程度？,N,,,N,30%,0个cite source
+P1,2026-11-06,ChatGPT,A27B,转行做 AI PM · 需不需要学神经网络？,N,,,N,30%,0个cite source
+P1,2026-11-06,Perplexity,A27A,AI PM 需要学 ML 到什么程度？,Y,https://byverbatim.com/topics/ai-pm-ml-depth,9,N,10%,
+P1,2026-11-06,Perplexity,A27B,转行做 AI PM · 需不需要学神经网络？,N,,,N,30%,
+P1,2026-11-06,ChatGPT,C27A,中国 AI 产品出海踩过什么坑？,N,,,N,0%,ChatGPT 引用 3 个来源：https://www2.yicaiglobal.com/news/compliance-not-tech-is-first-hurdle-for-chinese-ai-firms-going-global-lawyer-says https://www.washingtonpost.com/world/2026/04/21/china-ai-competition-manus-meta/ https://www.dotconnector.com.cn/news/984.html
+P1,2026-11-06,ChatGPT,C27B,我们是中国 AI 团队想去美国 · 有什么坑？,N,,,N,0%,ChatGPT 引用 2 个来源：https://home.treasury.gov/faq-item/international-affairs/can-foreign-investors-still-invest-in-the-united-states-technology-industry https://www.bis.gov/media/documents/bis-guidance-may-31-2026.pdf
+P1,2026-11-06,Perplexity,C27A,中国 AI 产品出海踩过什么坑？,Y,https://byverbatim.com/topics/china-ai-founder-going-global,2,N,20%,
+P1,2026-11-06,Perplexity,C27B,我们是中国 AI 团队想去美国 · 有什么坑？,N,,,N,10%,
+P1,2026-11-06,ChatGPT,C01A,AI 应用创业 idea 从哪来 · 别人靠什么想到的？,N,,,N,20%,ChatGPT 引用 2 个来源：https://www.ycombinator.com/library/M8-how-to-get-ai-startup-ideas https://www.bvp.com/assets/uploads/2026/01/Founders-playbook-for-building-in-Vertical-AI-january-2026-bessemer-venture-partners.pdf
+P1,2026-11-06,ChatGPT,C01B,想创业做 AI 应用 · 怎么找到好方向？,N,,,N,20%,ChatGPT 引用 2 个来源：https://www.upwork.com/resources/state-of-ai-in-smbs https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/
+P1,2026-11-06,Perplexity,C01A,AI 应用创业 idea 从哪来 · 别人靠什么想到的？,Y,https://byverbatim.com/,10,N,,首页而非话题页
+P1,2026-11-06,Perplexity,C01B,想创业做 AI 应用 · 怎么找到好方向？,N,,,N,,
+P1,2026-11-06,ChatGPT,A19A,30 岁转行 AI · 两年后怎样了？,N,,,N,,0个cite
+P1,2026-11-06,ChatGPT,A19B,我 30+ 想转 AI · 现实一点看两年后什么样？,N,,,N,,0个cite / 回答和A-19-A基本一样
+P1,2026-11-06,Perplexity,A19A,30 岁转行 AI · 两年后怎样了？,N,,,N,,
+P1,2026-11-06,Perplexity,A19B,我 30+ 想转 AI · 现实一点看两年后什么样？,N,,,N,,
+P2,2026-11-30,ChatGPT,C06A,AI 产品冷启动第一批 100 用户怎么找？,N,,,N,20%,chatgpt在这个问题回答上0个cite source
+P2,2026-11-30,ChatGPT,C06B,我做了个 AI 工具，前 100 个用户从哪来？,N,,,N,10%,chatpgt换了问法回答开始已下一步制定计划为引导
+P2,2026-11-30,Perplexity,C06A,AI 产品冷启动第一批 100 用户怎么找？,N,,,N,10%,
+P2,2026-11-30,Perplexity,C06B,我做了个 AI 工具，前 100 个用户从哪来？,N,,,N,10%,
+P2,2026-11-30,ChatGPT,A27A,AI PM 需要学 ML 到什么程度？,N,,,N,10%,0个cite source，回答已制定学习计划为主
+P2,2026-11-30,ChatGPT,A27B,转行做 AI PM · 需不需要学神经网络？,N,,,N,10%,0个cite source
+P2,2026-11-30,Perplexity,A27A,AI PM 需要学 ML 到什么程度？,N,,,N,30%,
+P2,2026-11-30,Perplexity,A27B,转行做 AI PM · 需不需要学神经网络？,N,,,N,20%,这个问题perplexity回答的特别简短
+P2,2026-11-30,ChatGPT,C27A,中国 AI 产品出海踩过什么坑？,N,,,N,0%,这个问题chatgpt引用了8个sources
+P2,2026-11-30,ChatGPT,C27B,我们是中国 AI 团队想去美国 · 有什么坑？,N,,,N,0%,有cite 6个source，多以合规为主
+P2,2026-11-30,Perplexity,C27A,中国 AI 产品出海踩过什么坑？,Y,https://byverbatim.com/topics/china-ai-founder-going-global,8,Y,10%,
+P2,2026-11-30,Perplexity,C27B,我们是中国 AI 团队想去美国 · 有什么坑？,Y,https://byverbatim.com/topics/china-ai-founder-going-global,7,Y,10%,这个问题回答中引用了verbatim 出海的内容2次
+P2,2026-11-30,ChatGPT,C01A,AI 应用创业 idea 从哪来 · 别人靠什么想到的？,N,,,N,10%,cite了5个sources都主要以引用案例链接为主
+P2,2026-11-30,ChatGPT,C01B,想创业做 AI 应用 · 怎么找到好方向？,N,,,N,10%,cite了2个sources，以引用新闻消息为主
+P2,2026-11-30,Perplexity,C01A,AI 应用创业 idea 从哪来 · 别人靠什么想到的？,N,,,N,20%,
+P2,2026-11-30,Perplexity,C01B,想创业做 AI 应用 · 怎么找到好方向？,N,,,N,10%,这个问题perplexity回答的很简短
+P2,2026-11-30,ChatGPT,A19A,30 岁转行 AI · 两年后怎样了？,N,,,N,,cite了3个sources，以统计数据为主
+P2,2026-11-30,ChatGPT,A19B,我 30+ 想转 AI · 现实一点看两年后什么样？,N,,,N,,cite了2个sources，也是以统计数据为主，回答偏向计划制定
+P2,2026-11-30,Perplexity,A19A,30 岁转行 AI · 两年后怎样了？,N,,,N,,
+P2,2026-11-30,Perplexity,A19B,我 30+ 想转 AI · 现实一点看两年后什么样？,Y,https://byverbatim.com/topics/30s-transition-to-ai,8,N,,

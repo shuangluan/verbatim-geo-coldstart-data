@@ -1,0 +1,13 @@
+Copyright (c) 2026 Shuang Luan
+
+The data files in data/ and ratings/, and the documentation in this repository,
+are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
+
+Summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party URLs listed in the data point to content owned by their respective
+publishers; this license does not cover that content.
+
+The code in scripts/ is licensed under the MIT License; see LICENSE.

@@ -1,0 +1,3 @@
+timepoint,date,engine,query_id,query_text_as_run,logged_in,model,web_search,in_sources,in_answer_text,file,note
+P3,2026-12-25,ChatGPT,C06A,AI 产品冷启动第一批 100 用户怎么找？,N,Auto (default),N,N,N,20261225_gpt_01.pdf,答案未联网，无来源
+P3,2026-12-25,ChatGPT,C06B,我做了个 AI 工具，前 100 个用户从哪来？,N,Auto (default),N,N,N,20261225_gpt_02.pdf,答案未联网，无来源

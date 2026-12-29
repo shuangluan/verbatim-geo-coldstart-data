@@ -1,0 +1,11 @@
+query_id,topic,phrasing,query_text,topic_page_url
+C06A,AI 产品冷启动,direct,AI 产品冷启动第一批 100 用户怎么找？,https://byverbatim.com/topics/ai-cold-start
+C06B,AI 产品冷启动,scenario,我做了个 AI 工具，前 100 个用户从哪来？,https://byverbatim.com/topics/ai-cold-start
+A27A,AI PM 需要学多少 ML,direct,AI PM 需要学 ML 到什么程度？,https://byverbatim.com/topics/ai-pm-ml-depth
+A27B,AI PM 需要学多少 ML,scenario,转行做 AI PM · 需不需要学神经网络？,https://byverbatim.com/topics/ai-pm-ml-depth
+C27A,中国 AI 创始人出海,direct,中国 AI 产品出海踩过什么坑？,https://byverbatim.com/topics/china-ai-founder-going-global
+C27B,中国 AI 创始人出海,scenario,我们是中国 AI 团队想去美国 · 有什么坑？,https://byverbatim.com/topics/china-ai-founder-going-global
+C01A,AI 应用创业 idea 从哪来,direct,AI 应用创业 idea 从哪来 · 别人靠什么想到的？,https://byverbatim.com/topics/ai-startup-idea
+C01B,AI 应用创业 idea 从哪来,scenario,想创业做 AI 应用 · 怎么找到好方向？,https://byverbatim.com/topics/ai-startup-idea
+A19A,30 岁转行 AI（占位页）,direct,30 岁转行 AI · 两年后怎样了？,https://byverbatim.com/topics/30s-transition-to-ai
+A19B,30 岁转行 AI（占位页）,scenario,我 30+ 想转 AI · 现实一点看两年后什么样？,https://byverbatim.com/topics/30s-transition-to-ai

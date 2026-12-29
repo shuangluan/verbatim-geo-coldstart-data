@@ -1,0 +1,15 @@
+source,window,metric,value,note
+Google Search Console,28 days ending ~2026-10-14,impressions,6,
+Google Search Console,28 days ending ~2026-10-14,clicks,0,
+Google Search Console,28 days ending ~2026-10-14,avg_position,24.5,
+Google Search Console,2026-10-08 to 2026-11-04,impressions,12,
+Google Search Console,2026-10-08 to 2026-11-04,clicks,0,
+Google Search Console,2026-10-08 to 2026-11-04,avg_position,13,
+Google Search Console,2026-11-02 to 2026-11-29,impressions,33,
+Google Search Console,2026-11-02 to 2026-11-29,clicks,0,
+Google Search Console,2026-11-02 to 2026-11-29,avg_position,9.7,visible queries were brand-like only ("verbatim cc" / "fab verbatim")
+PostHog,first 30 days after launch,visitors,96,
+PostHog,first 30 days after launch,visitors_from_organic_search,2,
+PostHog,first 30 days after launch,visitors_from_ai_engines,1,
+PostHog,first 30 days after launch,avg_session_duration,4m22s,real visitors
+PostHog,2026-11 (daily sums),visits,~18,approximate; summed by day
